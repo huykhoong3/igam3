@@ -30,14 +30,14 @@
 <h3 class="sub">Khởi động và cài đặt</h3>
 <details><summary>01　Kết nối màn hình và cấp nguồn</summary><p>Cắm cáp HDMI vào màn hình ngoài, chọn đúng đầu vào, nối bàn phím, chuột và LAN. Dùng bộ nguồn đúng thông số trên tem máy. Nếu máy đã có hệ điều hành, chuyển đến bước 3.</p></details>
 <details><summary>02　Cài Windows 11 (Khuyến khích Windows 11 LTSC)</summary><p>Sao lưu dữ liệu trên máy và USB. Trên một PC khác, tạo USB khởi động từ tệp ISO Windows 11 bằng USB trống từ 8 GB. Nếu dùng LTSC, chọn cột Enterprise LTSC 64-bit trên trang tải của Microsoft. Cắm USB vào M1, mở menu khởi động theo phím hiện trên màn hình và chọn USB UEFI. Kiểm tra đúng ổ đích trước khi cài.</p><a class="link" href="#files">Tải Windows 11 LTSC ↓</a></details>
-<details><summary>03　Kiểm tra driver và kết nối</summary><p>Đối chiếu mã thiết bị với các gói HP bên dưới. Cài thủ công driver Wi-Fi và Bluetooth cho Realtek 8821CE thay vì để Windows Update tự chọn. Khởi động lại, thử Wi-Fi, Bluetooth, âm thanh và hai cổng HDMI.</p></details></section>
+<details><summary>03　Kiểm tra driver và kết nối</summary><p>Tải <a href="#drivers" style="color:var(--o)">cả hai driver Realtek RTL8821CE</a>. Chạy lần lượt driver_wifi.exe và driver_bluetooth.exe, làm theo hướng dẫn của từng bộ cài. Khởi động lại, thử Wi-Fi, Bluetooth, âm thanh và hai cổng HDMI.</p></details></section>
 <section class="wrap" id="files"><div class="tag">04 / Tệp hỗ trợ</div><h2>Trung tâm tải xuống</h2>
 <h3 class="sub" id="drivers">Hệ điều hành và driver</h3><div class="resources">
 <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterprise"><i>monitor-down</i><span>Windows 11 Enterprise LTSC<small>Microsoft · Chọn ISO Enterprise LTSC 64-bit · Bản đánh giá</small></span><i>arrow-up-right</i></a>
 <a href="https://www.intel.com/content/www/us/en/support/detect.html"><i>cpu</i><span>Intel Driver & Support Assistant<small>Intel · Tìm driver tương thích</small></span><i>arrow-up-right</i></a>
-<a href="https://ftp.hp.com/pub/softpaq/sp168001-168500/sp168341.html"><i>wifi</i><span>Wi-Fi RTL8821CE<small>HP · Realtek Wireless LAN · SP168341</small></span><i>arrow-up-right</i></a>
-<a href="https://ftp.hp.com/pub/softpaq/sp160001-160500/sp160297.html"><i>bluetooth</i><span>Bluetooth RTL8821CE<small>HP · Realtek Bluetooth · SP160297</small></span><i>arrow-up-right</i></a>
-</div><p>HP phát hành các gói này cho máy HP. Trước khi cài trên iGam3, mở Device Manager → Properties → Details → Hardware Ids và đối chiếu mã của từng thiết bị với danh sách hỗ trợ của HP.</p>
+<a href="./driver_wifi.exe" download="driver_wifi.exe"><i>wifi</i><span>Tải driver Wi-Fi RTL8821CE<small>Windows · driver_wifi.exe</small></span><i>download</i></a>
+<a href="./driver_bluetooth.exe" download="driver_bluetooth.exe"><i>bluetooth</i><span>Tải driver Bluetooth RTL8821CE<small>Windows · driver_bluetooth.exe</small></span><i>download</i></a>
+</div><p>Mỗi nút tải một tệp .exe riêng. Để dùng cả Wi-Fi và Bluetooth, hãy cài cả hai tệp rồi khởi động lại máy.</p>
 <h3 class="sub">Phần mềm màn hình 3,5 inch</h3><div class="resources">
 <a href="https://github.com/cybvlsky/Ember"><i>activity</i><span>Ember<small>GitHub · Theo dõi nhiệt độ CPU, GPU và tùy chỉnh giao diện</small></span><i>arrow-up-right</i></a>
 <a href="HUYKHONG_TURZX_Mirror_V3.2.zip" download><i>monitor</i><span>HUYKHONG TURZX Mirror V3.2<small>Tải ZIP · Phản chiếu desktop hoặc ứng dụng · Xoay 90°</small></span><i>download</i></a>
